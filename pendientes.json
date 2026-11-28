@@ -1,6 +1,5 @@
 {
   "pendientes": [
-    {"shopify":{"id":"15550685905117","color":"Khaki Gris","sku":"2078087286233"},"filtro":"irun","linea":"I-RUN","nombre":"098F Khaki Gris","modelo":"098F","estilo":"Deportivas","genero":"mujer","color":"Khaki Gris","precio":89.9,"tallas":["35"],"agregado":"2026-11-28"},
-    {"shopify":{"id":"15550685905117","color":"Gris Castaño","sku":"2033397456417"},"filtro":"irun","linea":"I-RUN","nombre":"098F Gris Castaño","modelo":"098F","estilo":"Deportivas","genero":"mujer","color":"Gris Castaño","precio":89.9,"tallas":[35,36],"agregado":"2026-11-28"}
+    {"shopify":{"id":"15550685905117","color":"Khaki Gris","sku":"2078087286233"},"filtro":"irun","linea":"I-RUN","nombre":"098F Khaki Gris","modelo":"098F","estilo":"Deportivas","genero":"mujer","color":"Khaki Gris","precio":89.9,"tallas":["35"],"agregado":"2026-11-28"}
   ]
 }
