@@ -1,6 +1,5 @@
 {
   "pendientes": [
-    {"shopify":{"id":"15550906302685","color":"Negro Verde","sku":"2026158281328"},"filtro":"anda","linea":"Anda","nombre":"D310 Negro Verde","modelo":"D310","estilo":"Deportivas","genero":"mujer","color":"Negro Verde","precio":69.9,"tallas":[35,39],"agotadas":["35","37","38","39"],"agregado":"2026-11-28"},
     {"shopify":{"id":"15550906302685","color":"Blanco Mora","sku":"2042040339106"},"filtro":"anda","linea":"Anda","nombre":"D310 Blanco Mora","modelo":"D310","estilo":"Deportivas","genero":"mujer","color":"Blanco Mora","precio":69.9,"tallas":[35,39],"agotadas":["37","38"],"agregado":"2026-11-28"},
     {"shopify":{"id":"15550906302685","color":"Beige Mora","sku":"2020052246292"},"filtro":"anda","linea":"Anda","nombre":"D310 Beige Mora","modelo":"D310","estilo":"Deportivas","genero":"mujer","color":"Beige Mora","precio":69.9,"tallas":[35,39],"agotadas":["35","37"],"agregado":"2026-11-28"}
   ]
