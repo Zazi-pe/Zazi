@@ -1,3 +1,8 @@
 {
-  "pendientes": []
+  "pendientes": [
+    {"shopify":{"id":"15550602019037","color":"Blanco Plata","sku":"2010706490430"},"filtro":"irun","linea":"I-RUN","nombre":"333M Blanco Plata","modelo":"333M","estilo":"Urbanas","genero":"unisex","color":"Blanco Plata","precio":89.9,"tallas":[39,41],"agregado":"2026-11-28"},
+    {"shopify":{"id":"15550602019037","color":"Blanco Marrón","sku":"2017541290553"},"filtro":"irun","linea":"I-RUN","nombre":"333M Blanco Marrón","modelo":"333M","estilo":"Urbanas","genero":"unisex","color":"Blanco Marrón","precio":89.9,"tallas":[39,41],"agotadas":["40","41"],"agregado":"2026-11-28"},
+    {"shopify":{"id":"15550602051805","color":"Beige Gris","sku":"2018197751603"},"filtro":"irun","linea":"I-RUN","nombre":"267MO Beige Gris","modelo":"267MO","estilo":"Urbanas","genero":"unisex","color":"Beige Gris","precio":89.9,"tallas":[39,41],"agotadas":["40"],"agregado":"2026-11-28"},
+    {"shopify":{"id":"15550602084573","color":"Blanco Gris","sku":"2030590258480"},"filtro":"irun","linea":"I-RUN","nombre":"365M5 Blanco Gris","modelo":"365M5","estilo":"Urbanas","genero":"unisex","color":"Blanco Gris","precio":89.9,"tallas":[39,41],"agotadas":["40"],"agregado":"2026-11-28"}
+  ]
 }
