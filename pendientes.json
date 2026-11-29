@@ -1,7 +1,6 @@
 {
   "pendientes": [
     {"shopify":{"id":"15550931239133","color":"Verde Amarillo","sku":"2019098880522"},"filtro":"irun","linea":"I-RUN","nombre":"Knup K8334 Verde Amarillo","modelo":"Knup K8334","estilo":"Running","genero":"mujer","color":"Verde Amarillo","precio":85,"tallas":[36,38],"agregado":"2026-11-28"},
-    {"shopify":{"id":"15550931271901","color":"Negro","sku":"2098974581531"},"filtro":"irun","linea":"I-RUN","nombre":"Knup K8216 Negro","modelo":"Knup K8216","estilo":"Running","genero":"unisex","color":"Negro","precio":85,"tallas":[39,42],"agregado":"2026-11-28"},
     {"shopify":{"id":"15550931370205","color":"Blanco Rosa","sku":"2081637731565"},"filtro":"irun","linea":"I-RUN","nombre":"Knup K7825 Blanco Rosa","modelo":"Knup K7825","estilo":"Running","genero":"mujer","color":"Blanco Rosa","precio":85,"tallas":["38"],"agregado":"2026-11-28"}
   ]
 }
