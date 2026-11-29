@@ -1,6 +1,5 @@
 {
   "pendientes": [
-    {"shopify":{"id":"15550931173597","color":"Gris","sku":"2037672513666"},"filtro":"irun","linea":"I-RUN","nombre":"Knup K8089 Gris","modelo":"Knup K8089","estilo":"Running","genero":"mujer","color":"Gris","precio":85,"tallas":["39"],"agregado":"2026-11-28"},
     {"shopify":{"id":"15550931206365","color":"Mora Beige","sku":"2037386967267"},"filtro":"irun","linea":"I-RUN","nombre":"Knup K8145 Mora Beige","modelo":"Knup K8145","estilo":"Running","genero":"mujer","color":"Mora Beige","precio":85,"tallas":["37"],"agregado":"2026-11-28"},
     {"shopify":{"id":"15550931206365","color":"Mora Cyan","sku":"2034335357872"},"filtro":"irun","linea":"I-RUN","nombre":"Knup K8145 Mora Cyan","modelo":"Knup K8145","estilo":"Running","genero":"mujer","color":"Mora Cyan","precio":85,"tallas":["37"],"agregado":"2026-11-28"},
     {"shopify":{"id":"15550931239133","color":"Blanco Azure","sku":"2064420768801"},"filtro":"irun","linea":"I-RUN","nombre":"Knup K8334 Blanco Azure","modelo":"Knup K8334","estilo":"Running","genero":"mujer","color":"Blanco Azure","precio":85,"tallas":[37,38],"agregado":"2026-11-28"},
